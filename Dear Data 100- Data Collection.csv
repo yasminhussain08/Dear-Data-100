@@ -1,0 +1,101 @@
+﻿Index,Date ,Colour,Style,Pattern,Material,Location
+1,07/10/2026,Beige,Wrapped,Plain,Jersey,University
+2,07/10/2026,Olive Green,Draped,Ombre,Modal,University
+3,07/10/2026,Navy Blue,Draped,Striped,Modal,University
+4,07/10/2026,Brown,Turban,Plain,Jersey,Bus Stop
+5,08/10/2026,Dusty Pink,Wrapped,Plain,Chiffon,Train
+6,08/10/2026,Brown,Draped,Cheetah ,Modal,University
+7,10/10/2026,Beige,Draped,Floral,Modal,University
+8,11/10/2026,Purple,Wrapped,Plain,Jersey,Train
+9,12/10/2026,Lilac,Turban,Plain,Jersey,University
+10,13/10/2026,Blue,Draped,Plain,Chiffon,Train
+11,14/10/2026,Brown,Draped,Ombre,Jersey,University
+12,15/10/2026,Olive Green,Wrapped,Floral,Jersey,Train
+13,15/10/2026,White,Draped,Plain,Chiffon,University
+14,16/10/2026,Blue,Turban,Striped,Jersey,University
+15,17/10/2026,Brown,Draped,Cheetah ,Chiffon,Train
+16,17/10/2026,Pink,Draped,Floral,Modal,Train
+17,18/10/2026,Navy Blue,Wrapped,Plain,Modal,Shopping Mall
+18,18/10/2026,Taupe,Turban,Plain,Modal,University
+19,18/10/2026,Green,Wrapped,Floral,Jersey,University
+20,20/10/2026,Plum,Wrapped,Polka Dot,Chiffon,Train
+21,20/10/2026,Black,Draped,Floral,Jersey,Train
+22,21/10/2026,Grey,Draped,Plain,Modal,University
+23,22/10/2026,Lilac,Wrapped,Plain,Chiffon,Shopping Mall
+24,27/10/2026,Cream,Turban,Ombre,Jersey,Train
+25,27/10/2026,Beige,Draped,Ombre,Modal,University
+26,30/10/2026,Black,Turban,Plain,Jersey,Train
+27,30/10/2026,Light Blue,Draped,Floral,Modal,University
+28,31/10/2026,Beige,Wrapped,Plain,Modal,University
+29,01/11/2026,Brown,Draped,Striped,Modal,Train
+30,02/11/2026,Black ,Draped,Plain,Jersey,University
+31,02/11/2026,Beige,Wrapped,Plain,Jersey,Train
+32,02/11/2026,Burgundy,Draped,Floral,Chiffom,University
+33,03/11/2026,Cream,Wrapped,Plain,Modal,University
+34,03/11/2026,Grey,Draped,Striped,Jersey,Train
+35,04/11/2026,Olive Green,Draped,Plain,Modal,University
+36,04/11/2026,Black,Wrapped,Plain,Jersey,University
+37,04/11/2026,Dusty Pink,Draped,Ombre,Modal,Train
+38,05/11/2026,Brown,Wrapped,Cheetah,Chiffon,University
+39,05/11/2026,Navy Blue,Draped,Plain,Jersey,Train
+40,06/11/2026,Taupe,Draped,Plain,Modal,University
+41,06/11/2026,White,Turban,Plain,Jersey,University
+42,07/11/2026,Black,Wrapped,Floral,Chiffon,Shopping Mall
+43,07/11/2026,Chocolate Brown,Draped,Plain,Modal,Shopping Mall
+44,08/11/2026,Beige,Wrapped,Striped,Jersey,Train
+45,09/11/2026,Plum,Draped,Plain,Modal,University
+46,09/11/2026,Grey,Wrapped,Plain,Jersey,University
+47,09/11/2026,Black,Draped,Plain,Chiffon,Train
+48,10/11/2026,Sage Green,Draped,Floral,Modal,University
+49,10/11/2026,Brown,Wrapped,Plain,Jersey,Train
+50,11/11/2026,Cream,Draped,Plain,Chiffon,University
+51,11/11/2026,Navy Blue,Turban,Plain,Jersey,University
+52,11/11/2026,Beige,Draped,Ombre,Modal,Train
+53,12/11/2026,Black,Wrapped,Plain,Modal,University
+54,12/11/2026,Pink,Draped,Floral,Chiffon,University
+55,13/11/2026,Burgundy,Wrapped,Plain,Jersey,Train
+56,13/11/2026,Olive Green,Draped,Plain,Modal,University
+57,13/11/2026,Taupe,Wrapped,Polka Dot,Chiffon,University
+58,14/11/2026,Brown,Draped,Cheetah,Modal,Shopping Mall
+59,14/11/2026,Black,Turban,Plain,Jersey,Shopping Mall
+60,15/11/2026,Lilac,Draped,Plain,Chiffon,Train
+61,16/11/2026,Grey,Draped,Plain,Modal,University
+62,16/11/2026,Cream,Wrapped,Floral,Chiffon,University
+63,16/11/2026,Black,Draped,Plain,Jersey,Train
+64,17/11/2026,Chocolate Brown,Wrapped,Plain,Modal,University
+65,17/11/2026,Light Blue,Draped,Striped,Modal,University
+66,17/11/2026,Beige,Wrapped,Plain,Jersey,Train
+67,18/11/2026,Navy Blue,Draped,Plain,Chiffon,University
+68,18/11/2026,Dusty Pink,Wrapped,Floral,Modal,University
+69,18/11/2026,Black,Draped,Plain,Modal,Train
+70,19/11/2026,Olive Green,Wrapped,Plain,Jersey,University
+71,19/11/2026,Brown,Draped,Ombre,Modal,Train
+72,20/11/2026,White,Draped,Plain,Chiffon,University
+73,20/11/2026,Burgundy,Wrapped,Plain,Modal,University
+74,20/11/2026,Grey,Turban,Plain,Jersey,Train
+75,21/11/2026,Black,Wrapped,Plain,Jersey,Shopping Mall
+76,21/11/2026,Taupe,Draped,Floral,Modal,Shopping Mall
+77,22/11/2026,Cream,Wrapped,Polka Dot,Chiffon,Train
+78,23/11/2026,Brown,Draped,Plain,Modal,University
+79,23/11/2026,Black,Wrapped,Plain,Jersey,University
+80,23/11/2026,Sage Green,Draped,Plain,Modal,Train
+81,24/11/2026,Beige,Draped,Floral,Chiffon,University
+82,24/11/2026,Plum,Wrapped,Plain,Jersey,University
+83,24/11/2026,Navy Blue,Draped,Striped,Modal,Train
+84,25/11/2026,Black,Draped,Plain,Modal,University
+85,25/11/2026,Chocolate Brown,Wrapped,Cheetah,Chiffon,University
+86,25/11/2026,Grey,Draped,Plain,Jersey,Train
+87,26/11/2026,Cream,Wrapped,Plain,Modal,University
+88,26/11/2026,Dusty Pink,Draped,Ombre,Chiffon,University
+89,26/11/2026,Olive Green,Turban,Plain,Jersey,Train
+90,27/11/2026,Burgundy,Draped,Plain,Modal,University
+91,27/11/2026,Black,Wrapped,Plain,Jersey,University
+92,27/11/2026,Taupe,Draped,Striped,Modal,Train
+93,28/11/2026,Brown,Wrapped,Plain,Jersey,Shopping Mall
+94,28/11/2026,Beige,Draped,Cheetah,Chiffon,Shopping Mall
+95,28/11/2026,Navy Blue,Wrapped,Plain,Modal,Train
+96,29/11/2026,Black,Draped,Floral,Chiffon,Shopping Mall
+97,29/11/2026,Grey,Wrapped,Plain,Jersey,Train
+98,30/11/2026,Brown,Draped,Plain,Modal,University
+99,30/11/2026,Cream,Wrapped,Plain,Jersey,University
+100,30/11/2026,Black,Draped,Plain,Modal,Train
